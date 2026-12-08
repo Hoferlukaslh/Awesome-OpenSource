@@ -2946,5 +2946,30 @@
     "Wormhole"
   ],
   "repo": "https://github.com/denislupookov/altersend"
-}
+},
+  {
+    "name": "SiteWatcher",
+    "category": "Cloud & Serveur",
+    "description": "Surveillance auto-hébergée de sites web : disponibilité, temps de réponse, expiration TLS et domaines, pages de statut.",
+    "license": "MIT",
+    "platforms": [
+      "Web",
+      "Linux"
+    ],
+    "packages": {
+      "docker": "ghcr.io/nikkurkov/sitewatcher:sha-3ec2113e35291b5b9043d07358f559db1de3e632"
+    },
+    "url": "https://github.com/NikKurkov/sitewatcher",
+    "logo": "https://raw.githubusercontent.com/NikKurkov/sitewatcher/main/.mos/icon.svg",
+    "tags": [
+      "Monitoring",
+      "Self-hosting",
+      "Docker"
+    ],
+    "alternatives": [
+      "UptimeRobot",
+      "Pingdom"
+    ],
+    "repo": "https://github.com/NikKurkov/sitewatcher"
+  }
 ]
